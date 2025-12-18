@@ -1,0 +1,37 @@
+{
+    "productName": "LiteTodo",
+    "version": "0.1.0",
+    "identifier": "com.lite-todo.app",
+    "build": {
+        "beforeDevCommand": "npm run dev",
+        "beforeBuildCommand": "npm run build",
+        "devUrl": "http://localhost:1420",
+        "frontendDist": "../dist"
+    },
+    "app": {
+        "windows": [
+            {
+                "title": "LiteTodo",
+                "width": 800,
+                "height": 600,
+                "resizable": true,
+                "fullscreen": false
+            }
+        ],
+        "security": {
+            "csp": null
+        }
+    },
+    "bundle": {
+        "active": true,
+        "targets": "all"
+    },
+    "plugins": {
+        "notification": {
+            "allowChannels": true
+        },
+        "shell": {
+            "open": true
+        }
+    }
+}

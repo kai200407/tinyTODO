@@ -1,0 +1,20 @@
+[package]
+name = "lite-todo"
+version = "0.1.0"
+description = "A lightweight Todo app"
+authors = ["you"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2.0.0", features = [] }
+
+[dependencies]
+tauri = { version = "2.0.0", features = ["tray-icon"] }
+tauri-plugin-notification = "2.0.0"
+tauri-plugin-shell = "2.0.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+# bundled 特性确保在 Windows 上无需单独安装 SQLite DLL
+rusqlite = { version = "0.31", features = ["bundled", "chrono"] }
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = "1.0"
